@@ -100,10 +100,6 @@ Most analyst skill gaps trace back to weak fundamentals. Packet analysis, log re
 - 📖 [Linux Journey](https://linuxjourney.com/) - Free, gentle introduction to the Linux command line and system concepts.
 - 📖 [OverTheWire: Bandit](https://overthewire.org/wargames/bandit/) - Free command-line game that builds Linux shell confidence.
 
-### Core security concepts
-
-- 📖 [MITRE ATT&CK](https://attack.mitre.org/) and the [Pyramid of Pain](https://www.sans.org/tools/pyramid-of-pain/) - Learn how attackers behave and why behavior is harder to evade than indicators. Details in [Frameworks](#frameworks-and-knowledge-bases).
-
 ---
 
 ## Practice: labs, challenges, and datasets
@@ -150,7 +146,6 @@ Hands-on practice beats passive reading.
 - 📖 🆓 [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) - Visualize detection coverage and annotate technique layers.
 - 📖 🆓 [MITRE D3FEND](https://d3fend.mitre.org/) - Defensive countermeasures mapped to ATT&CK.
 - 📖 🆓 [MITRE CAR](https://car.mitre.org/) - Repository of detection analytics.
-- 📖 🆓 [MITRE Engage](https://engage.mitre.org/) - Adversary engagement and deception framework.
 - 📖 🆓 [Lockheed Martin Cyber Kill Chain](https://www.lockheedmartin.com/en-us/capabilities/cyber/cyber-kill-chain.html) · [Diamond Model](https://www.activeresponse.org/wp-content/uploads/2013/07/diamond.pdf) · [Unified Kill Chain](https://www.unifiedkillchain.com/) - Intrusion analysis models.
 - 📖 🆓 [Pyramid of Pain](https://www.sans.org/tools/pyramid-of-pain/) - Why detecting behavior beats blocking hashes.
 
@@ -239,7 +234,6 @@ You cannot detect what you cannot see. Start with telemetry, then pipe it somewh
 
 - 🆓 [Atomic Red Team](https://atomicredteam.io/) - Small, ATT&CK-mapped tests that prove detections fire.
 - 🆓 [DeTT&CT](https://github.com/rabobank-cdc/DeTTECT) - Map data source visibility and detection coverage to ATT&CK.
-- 📖 [MITRE Top ATT&CK Techniques Calculator](https://top-attack-techniques.mitre-engenuity.org/) - Prioritize which techniques to cover first.
 
 ### Learning the discipline
 
@@ -252,7 +246,6 @@ You cannot detect what you cannot see. Start with telemetry, then pipe it somewh
 
 ## Threat hunting
 
-- 📖 [TaHiTI](https://www.betaalvereniging.nl/wp-content/uploads/TaHiTI-Threat-Hunting-Methodology.pdf) - Structured hunting methodology integrating threat intelligence.
 - 📖 [Threat Hunter Playbook](https://threathunterplaybook.com/) - Hunt hypotheses with data and notebooks (OTRF).
 - 📖 [ThreatHunting Project](https://www.threathunting.net/) - Techniques and hypothesis libraries.
 - 🆓 [Velociraptor](https://docs.velociraptor.app/) - Hunt across endpoints with VQL.
@@ -283,13 +276,11 @@ You cannot detect what you cannot see. Start with telemetry, then pipe it somewh
 - 🆓 [AbuseIPDB](https://www.abuseipdb.com/) - Crowdsourced IP reputation.
 - 🆓 [GreyNoise](https://www.greynoise.io/) - Separate internet background noise from targeted activity.
 - 🆓 [Pulsedive](https://pulsedive.com/) - Free community threat intelligence.
-- 🆓 [ESET Malware IOCs](https://github.com/eset/malware-ioc) · [Mandiant Rules](https://github.com/mandiant/Rules) - Public IOCs and rules from vendor research.
 
 ### Infrastructure and exposure
 
 - 🆓 [Shodan](https://www.shodan.io/) · [Censys](https://search.censys.io/) - Internet-wide scanning search engines for pivoting.
 - 🆓 [urlscan.io](https://urlscan.io/) - Scan URLs and analyze the pages they load.
-- 🆓 [ThreatMiner](https://www.threatminer.org/) - Pivoting and passive DNS research (availability varies).
 
 ### Vulnerability intelligence
 
@@ -333,7 +324,6 @@ You cannot detect what you cannot see. Start with telemetry, then pipe it somewh
 - 🆓 [CyLR](https://github.com/orlikoski/CyLR) - Lightweight live-response collector.
 - 🆓 [Hoarder](https://github.com/muteb/Hoarder) - Collect high-value artifacts from Windows endpoints.
 - 🆓 [UAC](https://github.com/tclahr/uac) - Live-response collection for Linux, macOS, and Unix-like systems.
-- 🆓 [AutoMacTC](https://github.com/CrowdStrike/automactc) · [OSXCollector](https://github.com/Yelp/osxcollector) - macOS triage collection.
 - 🆓 [FTK Imager](https://www.exterro.com/digital-forensics-software/ftk-imager) - Disk and memory acquisition.
 - 🆓 [WinPmem](https://github.com/Velocidex/WinPmem) · [AVML](https://github.com/microsoft/avml) · [LiME](https://github.com/504ensicsLabs/LiME) - Memory acquisition for Windows and Linux.
 - 🆓 [Microsoft Extractor Suite](https://github.com/invictus-ir/Microsoft-Extractor-Suite) - Collect Microsoft 365 and Entra ID logs.
@@ -396,7 +386,6 @@ You cannot detect what you cannot see. Start with telemetry, then pipe it somewh
 
 ### Learning
 
-- 📖 [Practical Malware Analysis labs](https://practicalmalwareanalysis.com/labs/) - Companion labs for the classic book.
 - 📖 [Malware Unicorn workshops](https://malwareunicorn.org/) - Free reverse engineering workshops.
 - 🎥 [OALabs](https://www.youtube.com/@OALABS) - Malware analysis tutorials.
 
@@ -533,7 +522,6 @@ You cannot detect what you cannot see. Start with telemetry, then pipe it somewh
 - 🆓 [T-Pot](https://github.com/telekom-security/tpotce) - All-in-one multi-honeypot platform.
 - 🆓 [Cowrie](https://github.com/cowrie/cowrie) - SSH/Telnet honeypot that logs attacker sessions.
 - 🆓 [Honeyd](https://github.com/DataSoft/Honeyd) · [Dionaea](https://github.com/DinoTools/dionaea) - Classic honeypots for services and malware collection.
-- 🆓 [Kushtaka](https://kushtaka.org/) - Honeypot and honeytoken orchestrator for small teams.
 - 🆓 [Endlessh](https://github.com/skeeto/endlessh) · [LaBrea](http://labrea.sourceforge.net/labrea-info.html) - Tarpits.
 - 📖 [Awesome Honeypots](https://github.com/paralax/awesome-honeypots)
 
@@ -598,7 +586,6 @@ Certifications are optional but help with HR filters and structured learning. De
 
 - [Blue Team Level 1 (BTL1)](https://securityblue.team/certifications/blue-team-level-1/) - Hands-on practical exam.
 - [HTB CDSA](https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst) - Practical SOC analyst certification.
-- [CyberDefenders CCD](https://cyberdefenders.org/certifications/) - Practical blue team exam.
 - [TCM Security](https://certifications.tcm-sec.com/) - Check their current defensive offerings.
 - [INE eCIR and eCTHPv2](https://ine.com/security) - Incident response and threat hunting.
 
@@ -688,7 +675,6 @@ Certifications are optional but help with HR filters and structured learning. De
 - 📖 [Windows Security Log Encyclopedia](https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/) - Event ID lookup.
 - 📖 [Wireshark display filter reference](https://www.wireshark.org/docs/dfref/) - Official reference.
 - 📖 [Sigma specification](https://sigmahq.io/docs/) - Rule syntax.
-- 📖 [Splunk SPL Quick Reference](https://docs.splunk.com/Documentation/Splunk/latest/SearchReference/Search-reference-quickref) · [KQL Quick Reference](https://learn.microsoft.com/en-us/kusto/query/kql-quick-reference) - Query languages.
 - 📖 [ATT&CK Persistence tactic](https://attack.mitre.org/tactics/TA0003/) - Persistence techniques at a glance.
 - 📖 [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) - Secure development and configuration.
 - 📖 [Blue Team Notes](https://github.com/Purp1eW0lf/Blue-Team-Notes) - Command-line triage on Windows and Linux.
