@@ -229,6 +229,7 @@ You cannot detect what you cannot see. Start with telemetry, then pipe it somewh
 - 🆓 [Elastic detection-rules](https://github.com/elastic/detection-rules) - Production rules with documentation.
 - 🆓 [Microsoft Sentinel Content](https://github.com/Azure/Azure-Sentinel) - Detections, hunting queries, and workbooks.
 - 🆓 [Google SecOps detection rules](https://github.com/chronicle/detection-rules) - YARA-L examples.
+- 💲 [PwnDetect by Pwned Labs](https://pwnedlabs.io/pwndetect) - Detection feed for offensive AI agents across cloud, identity, Kubernetes, Linux and web logs, with native packs for eight SIEMs and Sigma rules for other platforms.
 
 ### Validation and coverage
 
